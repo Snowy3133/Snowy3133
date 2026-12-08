@@ -1,8 +1,6 @@
-
+Hi!! I'm a first year Computer Science student at King's College London. I'm interested in machine learning, both in building models and in how model training actually works on a computer. I also enjoy solving competitive programming problems in my free time. Examples of all this can be found here on my github.
 
 ```text
-                                              *          +:      :       *          *    +    *
-    .                                     *:  .  :*        :    :      :+            +:  .  :+
                              *            : ..@.. *+ ::    :.   .   .::          * +: ..   .. :+ *
                    ;*$#*=~,             *    ...    *  : .. ..  . ..     : :+ *     : .  @  . :
                .  =@@$#*=:-..             *:  :  :*        .       . .. :        * +  :. . .:  + *
@@ -29,8 +27,4 @@ $$$$$@@@@@@@@@$$$###***!!!!===-,,-,$@@@@@;     !   =!!#*;  ;!!**;!$~!*      =$=;
                        ,,.         .,,,,,                   ;.. =.-   # ! ;=;!;  .  ~~        ~~       .
                       .,,.         .,,,,,             ::.,,:!   *.,  ~* ; .       ~         ~      .
                       .,-,         ......      ,  .,, =:    !   ! ,   : .  ~~    ~~    ~~         ~~
-                      .,-,         ...,,,    ..=..    !=    !   !..           ,    ~        ~-     -~
-                      .,,,         .,,,,,...   =      =:    ;   ,      ~-        ,         -    ~~     -~
-                       .,.          .....      !      ;~    .                 ~-   ~~        -~       --
-                        .           .....      !      .            ~        -~     ~-         .      -
 ```
